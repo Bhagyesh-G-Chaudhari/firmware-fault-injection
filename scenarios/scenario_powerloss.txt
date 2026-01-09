@@ -1,0 +1,3 @@
+# Simulate power loss during erase/write (first operation fails)
+FLASH_ERASE once
+FLASH_WRITE once

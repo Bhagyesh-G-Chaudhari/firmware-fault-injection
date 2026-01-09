@@ -1,0 +1,2 @@
+# Force validation failures to test rollback path
+IMAGE_VALIDATE count 3

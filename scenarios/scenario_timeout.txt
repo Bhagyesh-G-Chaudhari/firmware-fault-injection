@@ -1,0 +1,2 @@
+# Simulate watchdog kicks occasionally failing
+WATCHDOG_KICK prob 0.40
